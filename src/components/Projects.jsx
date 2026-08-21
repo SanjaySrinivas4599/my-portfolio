@@ -1,7 +1,7 @@
 
 
 import weatherImage from "../components/weather.jpg"
-import TODOImage from "../components/Todo.jpg"
+import TODOImage from "../components/TODO.jpg"
 
 function Projects() {
   const projects = [
